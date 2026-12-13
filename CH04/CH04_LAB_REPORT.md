@@ -2,8 +2,6 @@
 
 *Complete both sections and commit this file with your code.*
 
-# Lab Report — Chapter 4: Quicksort
-
 ## Test Results
 
 ```text
